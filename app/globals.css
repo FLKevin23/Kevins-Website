@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f7f2e9;
+  color: #211e1a;
+}
+
+::selection {
+  background-color: #b5502b;
+  color: #f7f2e9;
+}
