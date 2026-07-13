@@ -14,7 +14,7 @@ Open http://localhost:3000.
 ## Structure
 
 - `app/` — layout, page, sitemap, robots
-- `components/` — one component per section (Header, Hero, CaseStudy, Offering, About, Contact, Footer)
+- `components/` — one component per section (Header, Hero, Challenges, Offering, About, Contact, Footer)
 - `content/de.ts` / `content/en.ts` — all copy, typed against `content/types.ts`. Edit these to change text; no other file contains user-facing strings.
 - `lib/LanguageContext.tsx` — language state (persisted to `localStorage`, defaults to browser language)
 
@@ -22,7 +22,7 @@ Open http://localhost:3000.
 
 - Replace placeholder email `hallo@kevinmeier.li` in `content/de.ts` / `content/en.ts` with the real business address
 - Add the real Calendly link in the same files
-- Insert the actual Lighthouse score in the case study copy
+- Review the anonymized scenarios in the Challenges section against real numbers you're comfortable sharing publicly
 - Register domain and update `metadataBase` in `app/layout.tsx`, plus the URLs in `app/sitemap.ts` and `app/robots.ts`
 - Add real photo in `components/About.tsx` (currently a placeholder box)
 - Add Impressum / Datenschutz pages before going live (legally required in FL/CH/EU)

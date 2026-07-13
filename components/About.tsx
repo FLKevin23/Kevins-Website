@@ -24,7 +24,9 @@ export default function About() {
               {p}
             </p>
           ))}
-          <p className="mt-2 font-display text-lg font-semibold text-accent">{about.fact}</p>
+          <p className="mt-2 font-display text-lg font-semibold text-accent">
+            {about.competencies}
+          </p>
         </div>
       </div>
     </section>

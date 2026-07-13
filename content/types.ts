@@ -1,6 +1,6 @@
 export type SiteContent = {
   nav: {
-    caseStudy: string;
+    challenges: string;
     offering: string;
     about: string;
     contact: string;
@@ -14,20 +14,15 @@ export type SiteContent = {
     ctaSecondary: string;
     proofLine: string;
   };
-  caseStudy: {
+  challenges: {
     eyebrow: string;
     headline: string;
     intro: string;
-    website: {
+    scenarios: {
       title: string;
-      before: string;
-      after: string[];
-    };
-    compliance: {
-      title: string;
-      before: string;
-      after: string[];
-    };
+      situation: string;
+      resolution: string;
+    }[];
   };
   offering: {
     eyebrow: string;
@@ -38,12 +33,14 @@ export type SiteContent = {
       description: string;
       bullets: string[];
     }[];
+    pricingLabel: string;
+    pricingNote: string;
   };
   about: {
     eyebrow: string;
     headline: string;
     paragraphs: string[];
-    fact: string;
+    competencies: string;
   };
   contact: {
     eyebrow: string;

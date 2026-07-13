@@ -9,12 +9,12 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "#F7F2E9",
-        surface: "#EFE6D6",
-        foreground: "#211E1A",
-        muted: "#5C574E",
-        accent: "#B5502B",
-        "accent-dark": "#8E3E21",
+        background: "#10120F",
+        surface: "#191D17",
+        foreground: "#E6E9E1",
+        muted: "#97A08E",
+        accent: "#4F7A5C",
+        "accent-dark": "#3B5D45",
       },
       fontFamily: {
         sans: ["var(--font-inter)", "sans-serif"],

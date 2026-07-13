@@ -7,7 +7,7 @@ export default function Contact() {
   const { contact } = content;
 
   return (
-    <section id="kontakt" className="border-t border-foreground/10 bg-foreground text-background">
+    <section id="kontakt" className="border-t border-foreground/10 bg-surface">
       <div className="mx-auto max-w-content px-6 py-20 md:py-28">
         <p className="mb-4 text-sm font-semibold uppercase tracking-widest text-accent">
           {contact.eyebrow}
@@ -15,7 +15,7 @@ export default function Contact() {
         <h2 className="max-w-2xl font-display text-3xl font-semibold tracking-tight md:text-4xl">
           {contact.headline}
         </h2>
-        <p className="mt-5 max-w-2xl text-lg text-background/80">{contact.body}</p>
+        <p className="mt-5 max-w-2xl text-lg text-muted">{contact.body}</p>
 
         <div className="mt-10 flex flex-col gap-6 sm:flex-row sm:items-center">
           <a
@@ -24,7 +24,7 @@ export default function Contact() {
           >
             {contact.emailLabel} — {contact.email}
           </a>
-          <span className="text-sm text-background/60">
+          <span className="text-sm text-muted">
             {contact.calendlyLabel} {contact.calendlyNote}
           </span>
         </div>

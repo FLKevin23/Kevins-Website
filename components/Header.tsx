@@ -7,7 +7,7 @@ export default function Header() {
   const { content } = useLanguage();
 
   const links = [
-    { href: "#case-study", label: content.nav.caseStudy },
+    { href: "#herausforderungen", label: content.nav.challenges },
     { href: "#angebot", label: content.nav.offering },
     { href: "#ueber-mich", label: content.nav.about },
     { href: "#kontakt", label: content.nav.contact },
@@ -29,7 +29,7 @@ export default function Header() {
         <div className="flex items-center gap-4">
           <a
             href="#kontakt"
-            className="hidden rounded-full bg-foreground px-4 py-2 text-sm font-medium text-background transition-colors hover:bg-accent sm:block"
+            className="hidden rounded-full bg-accent px-4 py-2 text-sm font-medium text-background transition-colors hover:bg-accent-dark sm:block"
           >
             {content.nav.ctaShort}
           </a>

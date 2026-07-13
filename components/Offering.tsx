@@ -36,6 +36,13 @@ export default function Offering() {
             </div>
           ))}
         </div>
+
+        <div className="mt-8 rounded-2xl border border-accent/30 bg-background p-6 md:p-8">
+          <p className="text-sm font-semibold uppercase tracking-widest text-accent">
+            {offering.pricingLabel}
+          </p>
+          <p className="mt-3 max-w-2xl text-sm text-muted">{offering.pricingNote}</p>
+        </div>
       </div>
     </section>
   );

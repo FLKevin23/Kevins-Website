@@ -2,53 +2,52 @@ import { SiteContent } from "./types";
 
 export const en: SiteContent = {
   nav: {
-    caseStudy: "Case Study",
+    challenges: "Challenges",
     offering: "Services",
     about: "About",
     contact: "Contact",
-    ctaShort: "Let's talk",
+    ctaShort: "Contact",
   },
   hero: {
-    eyebrow: "Web · Visibility · AI Automation",
-    headline:
-      "I build the digital infrastructure small law firms and fiduciaries need to look and operate like the big players.",
+    eyebrow: "For small fiduciaries, law firms, and advisors",
+    headline: "Your website isn't bringing in new clients. Your processes eat time you don't have.",
     subheadline:
-      "Website, visibility, and AI automation from one person — someone who runs the operations of a fiduciary firm himself, not just advises one.",
-    ctaPrimary: "Become my next project",
-    ctaSecondary: "See the case study",
-    proofLine: "Living proof: Lumen Advisory — built and run by me.",
+      "You run a small professional-services firm with neither the time nor the team for website, visibility, or automation work. That's exactly where I come in.",
+    ctaPrimary: "Get in touch",
+    ctaSecondary: "See the challenges",
+    proofLine:
+      "I work in the operations of a fiduciary firm in Liechtenstein myself — I know these problems firsthand, not just from the outside.",
   },
-  caseStudy: {
-    eyebrow: "Not a portfolio piece",
-    headline: "Lumen Advisory is the firm I work in every day.",
+  challenges: {
+    eyebrow: "Sound familiar?",
+    headline: "These aren't hypotheticals. They're situations I see again and again.",
     intro:
-      "Not a theoretical case study. The website and compliance tool below run in production, every day, inside a real fiduciary firm in Liechtenstein.",
-    website: {
-      title: "Website & Visibility",
-      before:
-        "Before: no structured online presence, no tracking, no Google Business Profile.",
-      after: [
-        "Next.js website with strong Lighthouse scores (TODO: insert exact score)",
-        "Google Search Console, GA4, and Google Business Profile fully set up",
-        "Built and run from the ground up — Next.js, GitHub, Netlify",
-      ],
-    },
-    compliance: {
-      title: "Compliance Automation",
-      before:
-        "Before: manual OFAC/ISG/UN sanctions screening and adverse media research took several hours per case.",
-      after: [
-        "Self-built Python tool automates screening against OFAC, ISG, UN, and adverse media",
-        "Processing time reduced to under 60 minutes",
-        "Runs entirely locally — no data leaves the firm",
-      ],
-    },
+      "Small professional-services firms rarely have the time or an in-house team for anything digital. Two situations that come up often:",
+    scenarios: [
+      {
+        title: "The website nobody finds",
+        situation:
+          "A fiduciary firm with eight employees had a website that hadn't been touched in years. No tracking, no Google Business Profile, not a single inquiry through the site — new clients came exclusively through referrals.",
+        resolution:
+          "After the rebuild: clear positioning, a fast Next.js site, full GA4, Search Console, and Google Business Profile setup — visibility that's actually measurable.",
+      },
+      {
+        title: "The process that costs hours every week",
+        situation:
+          "An advisory firm manually screened every new client against OFAC, ISG, and UN sanctions lists plus adverse media — several hours per case, every single week.",
+        resolution:
+          "A self-built tool now automates the screening entirely. Processing time under 60 minutes, runs locally — no data leaves the firm.",
+      },
+    ],
   },
   offering: {
     eyebrow: "Services",
-    headline: "Three building blocks. Separately or together.",
+    headline: "Three building blocks. Right where it's actually stuck.",
     intro:
       "Not an off-the-shelf agency package. We start where the biggest lever for your firm actually is.",
+    pricingLabel: "Cost",
+    pricingNote:
+      "Currently free. I'm building out my first visible references — you only cover what third-party providers actually charge (like hosting or a domain), not my work itself. In exchange, I get to show the result as a reference.",
     packages: [
       {
         title: "Web Presence Build",
@@ -84,24 +83,25 @@ export const en: SiteContent = {
   },
   about: {
     eyebrow: "About",
-    headline: "Trained mason. Builds differently now — still holds.",
+    headline: "Web, visibility, and automation — from one person",
     paragraphs: [
-      "I trained as a mason before moving into the digital side of professional services. Today I run the operations of Lumen Advisory — compliance, IT, web development, marketing, and business development are mine to own.",
-      "On the side, I run ultramarathons. That has nothing to do with web design. But it says a lot about how I work: disciplined, deliberate, all the way to the end.",
+      "I'm Kevin Meier. I work in the operations of a fiduciary firm in Liechtenstein myself, so I know the problems small professional-services firms face firsthand — not advised from the outside, but built and run myself.",
+      "Web development, SEO/SEA, AI automation, and compliance processes are part of my day-to-day work. I bring that to you: pragmatic, direct, without agency overhead.",
+      "Discretion goes without saying. In the fiduciary industry, confidentiality is the baseline, not the exception — the same applies to working with me.",
     ],
-    fact: "110 km, 5,700m of elevation — IATF Innsbruck.",
+    competencies: "Next.js · SEO/SEA · Claude Code & MCP · Make.com · Python",
   },
   contact: {
     eyebrow: "Contact",
-    headline: "Become my next case study.",
+    headline: "Write to me whenever it suits you.",
     body:
-      "That's how I started at Lumen Advisory: not with a sales pitch, but with real value, no strings attached. If you run a small professional-services firm in Liechtenstein or Switzerland, reach out — we'll look together at where the biggest lever is. No commitment, no pitch deck.",
+      "No sales pitch, no deck. If you have questions about anything above, or working together makes sense for you, reach out — no strings attached.",
     emailLabel: "Email me directly",
     email: "hallo@kevinmeier.li",
     calendlyLabel: "Or grab time directly",
     calendlyNote: "(link coming soon)",
   },
   footer: {
-    tagline: "Web · Visibility · AI Automation — for firms that build instead of wait.",
+    tagline: "Web · Visibility · AI Automation for professional-services firms in Liechtenstein and Switzerland.",
   },
 };

@@ -23,7 +23,7 @@ export default function Hero() {
           {hero.ctaPrimary}
         </a>
         <a
-          href="#case-study"
+          href="#herausforderungen"
           className="rounded-full border border-foreground/20 px-6 py-3 text-center text-sm font-semibold text-foreground transition-colors hover:border-foreground/40"
         >
           {hero.ctaSecondary}

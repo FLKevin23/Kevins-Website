@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Inter, Space_Grotesk } from "next/font/google";
 import { LanguageProvider } from "@/lib/LanguageContext";
 import "./globals.css";
@@ -27,6 +27,10 @@ export const metadata: Metadata = {
     type: "website",
     locale: "de_CH",
   },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#10120F",
 };
 
 export default function RootLayout({

@@ -1,6 +1,6 @@
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
-import CaseStudy from "@/components/CaseStudy";
+import Challenges from "@/components/Challenges";
 import Offering from "@/components/Offering";
 import About from "@/components/About";
 import Contact from "@/components/Contact";
@@ -12,7 +12,7 @@ export default function Home() {
       <Header />
       <main>
         <Hero />
-        <CaseStudy />
+        <Challenges />
         <Offering />
         <About />
         <Contact />
