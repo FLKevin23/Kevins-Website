@@ -3,6 +3,7 @@ export type SiteContent = {
     challenges: string;
     offering: string;
     about: string;
+    faq: string;
     contact: string;
     ctaShort: string;
   };
@@ -41,6 +42,14 @@ export type SiteContent = {
     headline: string;
     paragraphs: string[];
     competencies: string;
+  };
+  faq: {
+    eyebrow: string;
+    headline: string;
+    items: {
+      question: string;
+      answer: string;
+    }[];
   };
   contact: {
     eyebrow: string;

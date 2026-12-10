@@ -10,6 +10,7 @@ export default function Header() {
     { href: "#herausforderungen", label: content.nav.challenges },
     { href: "#angebot", label: content.nav.offering },
     { href: "#ueber-mich", label: content.nav.about },
+    { href: "#faq", label: content.nav.faq },
     { href: "#kontakt", label: content.nav.contact },
   ];
 

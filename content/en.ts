@@ -5,14 +5,15 @@ export const en: SiteContent = {
     challenges: "Challenges",
     offering: "Services",
     about: "About",
+    faq: "FAQ",
     contact: "Contact",
     ctaShort: "Contact",
   },
   hero: {
     eyebrow: "For small fiduciaries, law firms, and advisors",
-    headline: "Your website isn't bringing in new clients. Your processes eat time you don't have.",
+    headline: "Nobody comes for a website. Everybody comes because of a question that won't go away.",
     subheadline:
-      "You run a small professional-services firm with neither the time nor the team for website, visibility, or automation work. That's exactly where I come in.",
+      "Usually it sounds like this: “Why can't anyone find me on Google?” Or: “Why does this one task cost me another hour?” I know these questions — and I like solving them.",
     ctaPrimary: "Get in touch",
     ctaSecondary: "See the challenges",
     proofLine:
@@ -20,9 +21,10 @@ export const en: SiteContent = {
   },
   challenges: {
     eyebrow: "Sound familiar?",
-    headline: "These aren't hypotheticals. They're situations I see again and again.",
+    headline:
+      "Nobody thinks “I should improve my SEO.” Everybody thinks “why isn't the phone ringing?”",
     intro:
-      "Small professional-services firms rarely have the time or an in-house team for anything digital. Two situations that come up often:",
+      "That's the difference I see: not an abstract marketing problem, but a very concrete one — too few inquiries, too much manual work. Two situations that come up again and again:",
     scenarios: [
       {
         title: "The website nobody finds",
@@ -61,7 +63,7 @@ export const en: SiteContent = {
       },
       {
         title: "Visibility & Content",
-        description: "Get found when it matters — organic and paid.",
+        description: "So potential clients find you before they even know your name.",
         bullets: [
           "SEO fundamentals, technical and content-side",
           "SEA campaign setup",
@@ -86,10 +88,42 @@ export const en: SiteContent = {
     headline: "Web, visibility, and automation — from one person",
     paragraphs: [
       "I'm Kevin Meier. I work in the operations of a fiduciary firm in Liechtenstein myself, so I know the problems small professional-services firms face firsthand — not advised from the outside, but built and run myself.",
-      "Web development, SEO/SEA, AI automation, and compliance processes are part of my day-to-day work. I bring that to you: pragmatic, direct, without agency overhead.",
+      "You're not talking to an account manager who hands the work off to a team — you're talking directly to the person writing the code and building the tool. No layer in between.",
+      "Web development, SEO/SEA, AI automation, and compliance processes are part of my day-to-day work. I bring that to you: pragmatic, direct, without agency overhead. What I like most is building things that solve a real problem — not because it's my job, but because I enjoy it.",
       "Discretion goes without saying. In the fiduciary industry, confidentiality is the baseline, not the exception — the same applies to working with me.",
     ],
     competencies: "Next.js · SEO/SEA · Claude Code & MCP · Make.com · Python",
+  },
+  faq: {
+    eyebrow: "FAQ",
+    headline: "What people ask me first",
+    items: [
+      {
+        question: "What does this cost?",
+        answer:
+          "Nothing for my work right now. I'm building out my first visible references — you only cover what third-party providers actually charge, like hosting or a domain.",
+      },
+      {
+        question: "Why you and not an agency?",
+        answer:
+          "Because you talk to me, not to an account manager who hands the work to a team. One person knows your situation from start to finish — that's faster and more personal than any agency setup.",
+      },
+      {
+        question: "How discreet is this?",
+        answer:
+          "Discretion goes without saying — just like in the fiduciary industry itself. Whatever you tell me stays between us, whether or not it turns into a collaboration.",
+      },
+      {
+        question: "How fast does this move?",
+        answer:
+          "Depends on the topic. A website takes weeks, an automation often just days. In the first conversation, I'll tell you honestly what to expect.",
+      },
+      {
+        question: "What if it turns out not to be a fit?",
+        answer:
+          "Then say so. There's no contract holding you in, and no pitch I need to push through. What's useful to you decides — not a close.",
+      },
+    ],
   },
   contact: {
     eyebrow: "Contact",

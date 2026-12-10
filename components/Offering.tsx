@@ -23,6 +23,7 @@ export default function Offering() {
               key={pkg.title}
               className="flex flex-col rounded-2xl border border-foreground/10 bg-background p-6 md:p-8"
             >
+              <div className="mb-5 h-12 w-12 rounded-lg border border-dashed border-foreground/20 bg-surface" />
               <h3 className="font-display text-xl font-semibold">{pkg.title}</h3>
               <p className="mt-3 text-sm text-muted">{pkg.description}</p>
               <ul className="mt-6 space-y-3">

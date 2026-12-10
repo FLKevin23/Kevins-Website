@@ -23,6 +23,7 @@ export default function Challenges() {
               key={scenario.title}
               className="rounded-2xl border border-foreground/10 bg-surface p-6 md:p-8"
             >
+              <div className="mb-6 aspect-video w-full rounded-xl border border-dashed border-foreground/20 bg-background" />
               <h3 className="font-display text-xl font-semibold">{scenario.title}</h3>
               <p className="mt-3 text-sm text-muted">{scenario.situation}</p>
               <div className="mt-5 flex gap-3 border-t border-foreground/10 pt-5 text-sm">
